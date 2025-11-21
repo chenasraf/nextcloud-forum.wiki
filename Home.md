@@ -18,7 +18,7 @@ The **Nextcloud Forum App** transforms your Nextcloud into a complete community 
 
 ## Getting Help
 
-- Report issues on GitHub: https://github.com/casraf/nextcloud-forum/issues/new/choose
+- Report issues on GitHub: https://github.com/chenasraf/nextcloud-forum/issues/new/choose
 
 ---
 ## Contributing
