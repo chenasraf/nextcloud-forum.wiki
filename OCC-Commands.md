@@ -212,14 +212,4 @@ Output: Shows notifier ID, name, and test notification details, or error message
   
   ```
     tail -f /var/www/html/data/nextcloud.log
-    ```
-
-This updated section provides:
-
-1. **Complete command list** - All 6 available OCC commands
-2. **Detailed descriptions** - What each command does
-3. **Parameter documentation** - Required and optional parameters with examples
-4. **Use cases** - When to use each command
-5. **Output information** - What feedback to expect
-6. **Quick reference table** - Easy lookup for command syntax
-7. **Tips section** - Best practices and troubleshooting
+  ```
