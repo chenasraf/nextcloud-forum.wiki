@@ -46,6 +46,36 @@ Control access with two permission levels:
   - Total users, threads, posts, and categories
   - Recent activity metrics
   - User statistics (top posters, recent activity)
+
+### Guest Access
+
+The Forum app supports optional guest access, allowing unauthenticated users to view forum content
+without requiring a Nextcloud account.
+
+#### Enabling Guest Access
+
+1. Navigate to **Forum Admin → Forum settings**
+2. Enable the "Allow guest access" option
+3. Configure guest role permissions under **Admin → Roles → Guest**
+4. Set per-category access permissions for the guest role
+
+#### Guest Capabilities
+
+**Guests can:**
+
+- View threads and posts in categories with guest access enabled
+- Search forum content
+- View user profiles and statistics
+
+**Guests cannot:**
+
+- Create threads or post replies
+- Subscribe to threads
+- Access user preferences
+- View read/unread status
+- Moderate categories
+- Access admin tools
+
 ### Best Practices
 
   - Set Clear Permissions - Define who can view, post, and moderate in each category
