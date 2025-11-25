@@ -102,7 +102,8 @@ Example searches:
 ### User Preferences
 
 Customize your forum experience:
-- Auto-Subscribe - Automatically subscribe to threads you create
+- Auto-subscribe to threads I create - Automatically get notified when threads you create receive replies
+- Upload directory - Set the directory where files uploaded through the forum go to in your storage
 
 ### Reading Experience
 
