@@ -37,9 +37,40 @@ Common formatting options:
 
 ### Attaching Files
 
-Files from your Nextcloud storage can be attached to posts using the `[attachment]` tag. 
+Files from your Nextcloud storage can be attached to posts using the `[attachment]` BBCode. You can attach files in three ways:
 
-**Note:** Attachments will be visible to anyone who can view the thread. Don't share files you would like to keep entirely private.
+#### Using the Attachment Button
+
+When composing a post, click the paperclip icon (📎) in the toolbar to open the attachment menu:
+
+1. Pick file from Nextcloud
+  - Browse your existing Nextcloud files
+  - Select a file to attach
+  - The file path will be inserted as [attachment]path/to/file[/attachment]
+2. Upload file to Nextcloud
+  - Select a file from your computer
+  - The file will be uploaded to your configured upload directory
+  - Once complete, the attachment tag will be automatically inserted
+
+#### Using Drag and Drop
+
+You can also drag and drop files directly into the editor:
+
+1. Drag a file from your computer over the editor area
+2. A drop zone will appear indicating you can drop the file
+3. Release the file to start uploading
+4. The attachment will be inserted once the upload completes
+
+#### Configuring Upload Directory
+
+By default, uploaded files are saved to a "Forum" folder in your Nextcloud files. To change this:
+
+1. Go to Preferences (click your name in the top right)
+2. Find the Files section
+3. Enter your preferred directory path or click Browse to select a folder
+4. Click Save
+
+**Note**: Attachments will be visible to anyone who can view the thread, regardless of the file's sharing settings. Do not attach files you would like to keep entirely private.
 
 ### Interacting with Posts
 
@@ -64,9 +95,9 @@ Find content quickly:
 - Advanced Queries - Use quotes for phrases, - to exclude, AND/OR for boolean logic
 
 Example searches:
-- "feature request" - Exact phrase
-- bug -resolved - Bug posts excluding "resolved"
-- (feature OR enhancement) AND urgent - Complex query
+- `"feature request"` - Exact phrase
+- `bug -resolved` - Bug posts excluding "resolved"
+- `(feature OR enhancement) AND urgent` - Complex query
 
 ### User Preferences
 
