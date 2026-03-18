@@ -16,17 +16,18 @@ Most development processes are automated:
 While automation handles most workflows, the following commands are available for local development
 and debugging:
 
-| Command          | Description                                                | Notes                                                                               |
-| ---------------- | ---------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| `make`           | Installs dependencies and compiles frontend/backend assets |                                                                                     |
-| `make test`      | Runs unit and integration tests                            |                                                                                     |
-| `make format`    | Auto-fix code style                                        |                                                                                     |
-| `make lint`      | Check code quality                                         |                                                                                     |
-| `make openapi`   | Generate OpenAPI documentation                             | Output saved to `openapi.json`                                                      |
-| `make appstore`  | Production build for Nextcloud app store                   |                                                                                     |
-| `make source`    | Create full source package                                 |                                                                                     |
-| `make distclean` | Clean build artifacts and dependencies                     |                                                                                     |
-| `make sign`      | Sign release archive with SHA-512 signature                | Run after uploading `.tar.gz` to GitHub. Uses `~/.nextcloud/certificates/forum.key` |
+| Command              | Description                                                | Notes                                                                               |
+| -------------------- | ---------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| `make`               | Installs dependencies and compiles frontend/backend assets |                                                                                     |
+| `make test`          | Runs PHP unit tests                                        |                                                                                     |
+| `make test-frontend` | Runs frontend (Vitest) tests                               |                                                                                     |
+| `make format`        | Auto-fix code style                                        |                                                                                     |
+| `make lint`          | Check code quality                                         |                                                                                     |
+| `make openapi`       | Generate OpenAPI documentation                             | Output saved to `openapi.json`                                                      |
+| `make appstore`      | Production build for Nextcloud app store                   |                                                                                     |
+| `make source`        | Create full source package                                 |                                                                                     |
+| `make distclean`     | Clean build artifacts and dependencies                     |                                                                                     |
+| `make sign`          | Sign release archive with SHA-512 signature                | Run after uploading `.tar.gz` to GitHub. Uses `~/.nextcloud/certificates/forum.key` |
 
 ---
 
@@ -63,7 +64,7 @@ it for you. It also injects:
 - `version` — the next numeric version
 - `dt` — a timestamp like `YYYYMMDDHHmmss` (via `date-fns`)
 
-You don’t pass a name for migrations.
+You don't pass a name for migrations.
 
 ## Resources
 
@@ -82,3 +83,5 @@ You don’t pass a name for migrations.
   [Nextcloud OCP API](https://docs.nextcloud.com/server/latest/developer_manual/)
 - **Database**: SQLite, MySQL, or PostgreSQL (via Nextcloud)
 - **BBCode Parsing**: [ChrisKonnertz/BBCode](https://github.com/chriskonnertz/bbcode)
+- **Testing**: [PHPUnit](https://phpunit.de/) (backend), [Vitest](https://vitest.dev/) +
+  [Vue Test Utils](https://test-utils.vuejs.org/) (frontend)
