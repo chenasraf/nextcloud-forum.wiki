@@ -113,7 +113,9 @@ Templates are personal to each user and persist across sessions.
 - **React with Emoji** - Click the reaction button to add emoji reactions to posts
 - **Quote Reply** - Quote another post in your reply
 - **Edit Your Posts** - Edit your own posts after publishing (shows "edited" indicator)
-- **View Edit History** - See previous versions of edited posts, including who edited and when
+- **View Edit History** - See previous versions of edited posts, including who edited and when.
+  Visibility depends on forum settings — see
+  [Edit History Visibility](Administration#edit-history-visibility)
 - **View User Profiles** - Click on usernames to see post history and statistics
 
 ### Thread Drafts
@@ -171,12 +173,17 @@ Thread lists and replies are paginated for better performance:
 
 Customize your forum experience:
 
-- **Auto-subscribe to threads I create** - Automatically get notified when threads you create
+- **Auto-subscribe to threads I create** — Automatically get notified when threads you create
   receive replies
-- **Auto-subscribe to threads I reply to** - Automatically subscribe when you post a reply
-- **Upload directory** - Set the directory where files uploaded through the forum go to in your
+- **Auto-subscribe to threads I reply to** — Automatically subscribe when you post a reply
+- **Upload directory** — Set the directory where files uploaded through the forum go to in your
   storage
-- **Signature** - Set a BBCode-formatted signature that appears on your posts
+- **Signature** — Set a BBCode-formatted signature that appears on your posts
+- **Hide my edit history from other accounts** — When enabled, other accounts cannot view the edit
+  history of your posts. Administration and moderators can always view edit history. This option is
+  only available when the forum administrator has enabled both public edit history and the account
+  override setting. See [Edit History Visibility](Administration#edit-history-visibility) for
+  details.
 
 ### Reading Experience
 

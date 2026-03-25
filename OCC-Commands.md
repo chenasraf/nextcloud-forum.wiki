@@ -76,14 +76,14 @@ Notes
 - Adjust container names based on your Docker setup
 - Check your Nextcloud documentation if commands don't work as expected
 
-## General Administration
+## General Server Administration
 
 ```
 forum:repair-seeds
 ```
 
 Initialize or repair forum data. Safe to run multiple times as it will skip data that already
-exists.
+exists. Also available in the server administration panel (Settings > Administration > Forum).
 
 What it does:
 
@@ -108,11 +108,12 @@ When to use:
 forum:rebuild-all-stats
 ```
 
-Rebuild all statistics including users, categories, threads, and posts.
+Rebuild all statistics including accounts, categories, threads, and posts. Also available in the
+server administration panel (Settings > Administration > Forum).
 
 What it does:
 
-- Rebuilds user statistics (post count, thread count, first/last post dates)
+- Rebuilds account statistics (post count, thread count, first/last post dates)
 - Rebuilds category statistics (thread count, post count)
 - Rebuilds thread statistics (post count, last post reference)
 
@@ -128,17 +129,17 @@ When to use:
 forum:rebuild-user-stats
 ```
 
-Rebuild user statistics only.
+Rebuild account statistics only.
 
 What it does:
 
-- Recalculates post count for all users
-- Recalculates thread count for all users
+- Recalculates post count for all accounts
+- Recalculates thread count for all accounts
 - Updates first and last post timestamps
-- Creates missing user stats records
-- Updates existing user stats records
+- Creates missing account stats records
+- Updates existing account stats records
 
-Output: Shows number of users processed, created, and updated
+Output: Shows number of accounts processed, created, and updated
 
 ---
 
@@ -157,17 +158,17 @@ What it does:
 
 Output: Shows number of categories and threads processed and updated
 
-## User Management
+## Account Management
 
 ```
 forum:set-role <username> <role>
 ```
 
-Assign a forum role to a user.
+Assign a forum role to an account.
 
 Parameters:
 
-- username (required) - The Nextcloud username of the user
+- username (required) - The Nextcloud username of the account
 - role (required) - Either a role ID (numeric) or role name (case-insensitive)
 
 Examples:
@@ -187,10 +188,11 @@ php occ forum:set-role charlie 1
 
 Notes:
 
-- Validates that the user exists in Nextcloud
+- Validates that the account exists in Nextcloud
 - Checks if role exists before assignment
 - Prevents duplicate role assignments
 - For multiple roles with same name, use numeric ID
+- Also available in the server administration panel (Settings > Administration > Forum)
 
 ## Testing & Diagnostics
 
@@ -217,14 +219,14 @@ Output: Shows notifier ID, name, and test notification details, or error message
 
 ## Quick Reference
 
-| Command                    | Purpose                       | Parameters          |
-| -------------------------- | ----------------------------- | ------------------- |
-| forum:repair-seeds         | Initialize/repair forum data  | None                |
-| forum:rebuild-all-stats    | Rebuild all statistics        | None                |
-| forum:rebuild-user-stats   | Rebuild user statistics only  | None                |
-| forum:rebuild-thread-stats | Rebuild category/thread stats | None                |
-| forum:set-role             | Assign role to user           | `<username> <role>` |
-| forum:test-notifier        | Test notification system      | None                |
+| Command                    | Purpose                         | Parameters          |
+| -------------------------- | ------------------------------- | ------------------- |
+| forum:repair-seeds         | Initialize/repair forum data    | None                |
+| forum:rebuild-all-stats    | Rebuild all statistics          | None                |
+| forum:rebuild-user-stats   | Rebuild account statistics only | None                |
+| forum:rebuild-thread-stats | Rebuild category/thread stats   | None                |
+| forum:set-role             | Assign role to account          | `<username> <role>` |
+| forum:test-notifier        | Test notification system        | None                |
 
 ## Tips
 
