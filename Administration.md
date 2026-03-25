@@ -33,7 +33,8 @@ Organize your forum by creating:
 
 Control access with multiple permission levels:
 
-- **Global Permissions** — Role-level (management tools access, role editing, category management)
+- **Global Permissions** — Role-level (dashboard, account management, roles, categories, BBCodes,
+  moderation)
 - **Category Permissions** — Per-role or per-team, per-category (view, post, reply, moderate)
 - **Team Permissions** — Assign permissions to Nextcloud Teams for easier bulk management
 
@@ -41,9 +42,9 @@ Control access with multiple permission levels:
 
 - Create custom roles with names, descriptions, and color coding (light/dark theme variants)
 - Assign multiple roles to accounts
-- Default roles: Admin (full access), Moderator (moderation tools), User (basic access), Guest
-  (limited access)
-- Guest and Default roles cannot have moderator permissions
+- Default roles: Admin (full access), Moderator (moderation and management tools), User (basic
+  access), Guest (limited access)
+- Guest and Default roles cannot have management or moderator permissions
 
 ### Team-Based Permissions
 
@@ -67,6 +68,31 @@ Teams:
 - **Hide threads** — Remove inappropriate content from view
 - **Move threads** — Relocate threads between categories (requires moderate permission on target
   category)
+
+### Moderation Page
+
+The moderation page allows moderators and administrators to review and restore deleted content.
+Access it from the **Management > Moderation** sidebar item.
+
+#### Deleted Threads
+
+- Browse all soft-deleted threads with search and sorting (newest/oldest deleted first)
+- Each thread shows its original title, author, category, and when it was deleted
+- Click a thread to preview it in a modal with all its posts (including deleted replies)
+- Restore a thread to make it visible again — statistics are automatically recalculated
+
+#### Deleted Replies
+
+- Browse all soft-deleted replies with search and sorting
+- Each reply shows the full content with BBCode formatting, author info, and a link to the original
+  thread
+- Restore a reply to make it visible again in its thread
+
+#### Permissions
+
+Access to the moderation page is controlled by the **Moderation** role permission. By default, the
+Admin and Moderator roles have this permission enabled. It can be configured per role in
+**Management > Roles**.
 
 ### BBCode Management
 
