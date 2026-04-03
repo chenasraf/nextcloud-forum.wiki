@@ -1,7 +1,7 @@
 The forum has two administration surfaces:
 
 - **Forum management** — the in-app management panel accessed from the sidebar. Used for day-to-day
-  configuration: categories, roles, permissions, BBCodes, and user management.
+  configuration: categories, roles, permissions, BBCodes, and account management.
 - **Server administration** — the Nextcloud Settings > Administration > Forum panel. Used for
   system-level operations: repairing seed data, rebuilding statistics, and assigning roles.
 
@@ -9,7 +9,7 @@ The forum has two administration surfaces:
 
 ## Forum Management
 
-Users with the appropriate role permissions can access the management panel from the sidebar
+Accounts with the appropriate role permissions can access the management panel from the sidebar
 navigation inside the forum app.
 
 ### Getting Started
@@ -55,7 +55,7 @@ Teams:
 - Useful for granting access to organizational groups without creating custom roles
 - Managed through the category edit interface under the permissions table
 
-### User Management
+### Account Management
 
 - View all forum accounts and their statistics
 - Assign forum roles to Nextcloud accounts
@@ -170,7 +170,7 @@ The visibility of edit history is determined by a layered set of rules:
   of any post. When disabled, only post owners can view their own edit history.
 - **Allow accounts to hide their own edit history** — Only visible when public edit history is
   enabled. When enabled, accounts get a privacy option in their
-  [preferences](Users#user-preferences) to hide their edit history from other accounts.
+  [preferences](Users#account-preferences) to hide their edit history from other accounts.
 
 #### Account preferences
 

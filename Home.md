@@ -13,7 +13,7 @@ controls.
 
 - **Organized Categories** - Structure discussions with headers and categories, with customizable
   colors and design
-- **Rich Discussions** - BBCode formatting, file attachments, emoji reactions, and user mentions
+- **Rich Discussions** - BBCode formatting, file attachments, emoji reactions, and mentions
 - **Smart Notifications** - Subscribe to threads, get notified on replies and @mentions
 - **Role & Team Permissions** - Flexible permission system for view, post, reply, and moderation,
   assignable to roles or Nextcloud Teams
@@ -22,9 +22,9 @@ controls.
 - **Moderation Tools** - Lock, pin, hide, and move threads with role-based access
 - **Statistics Dashboard** - Dashboard widgets for forum activity, top threads, and top categories
 - **Bookmarks** - Save threads for quick access
-- **User Profiles** - Signatures, post history, and activity tracking
+- **Account Profiles** - Signatures, post history, and activity tracking
 - **Drafts** - Auto-saved thread drafts per category
-- **Guest Access** - Optional guest viewing and posting for unauthenticated users
+- **Guest Access** - Optional guest viewing and posting for unauthenticated people
 - **Pagination** - Paginated thread lists, replies, bookmarks, and search results
 
 ## Getting Help

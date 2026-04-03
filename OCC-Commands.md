@@ -92,7 +92,7 @@ What it does:
 - Creates default categories if missing
 - Sets up category permissions for all roles
 - Creates default BBCodes if missing
-- Assigns user roles as needed
+- Assigns account roles as needed
 - Creates welcome thread if missing
 
 When to use:

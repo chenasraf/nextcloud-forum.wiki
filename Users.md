@@ -42,14 +42,14 @@ Common formatting options:
 - File Attachments - `[attachment]/path/to/file[/attachment]`
 - YouTube - `[youtube]video-id[/youtube]`
 
-### Mentioning Users
+### Mentions
 
-You can mention other users in your posts using the `@` symbol:
+You can mention other accounts in your posts using the `@` symbol:
 
 - Type `@` followed by a username to mention someone
 - For usernames with spaces, use quotes: `@"John Doe"`
-- Mentioned users receive a notification
-- An autocomplete menu appears as you type to help find users
+- Mentioned accounts receive a notification
+- An autocomplete menu appears as you type to help find accounts
 
 ### Attaching Files
 
@@ -106,7 +106,7 @@ Save frequently used text snippets as templates for quick insertion:
    - **Neither** - Disabled (saved but hidden)
 4. Click "Insert" on any template to insert its content into the editor
 
-Templates are personal to each user and persist across sessions.
+Templates are personal to each account and persist across sessions.
 
 ### Interacting with Posts
 
@@ -116,7 +116,7 @@ Templates are personal to each user and persist across sessions.
 - **View Edit History** - See previous versions of edited posts, including who edited and when.
   Visibility depends on forum settings — see
   [Edit History Visibility](Administration#edit-history-visibility)
-- **View User Profiles** - Click on usernames to see post history and statistics
+- **View Account Profiles** - Click on usernames to see post history and statistics
 
 ### Thread Drafts
 
@@ -169,7 +169,7 @@ Thread lists and replies are paginated for better performance:
 - Page numbers show with smart ellipses for long lists
 - First, previous, next, and last page buttons are available
 
-### User Preferences
+### Account Preferences
 
 Customize your forum experience:
 
